@@ -12,8 +12,9 @@ Trabajo teórico nro 2
 
     
 
-1. ¿Qué es una lista en programación?
+1 ¿Qué es una lista en programación?
 Una lista es una estructura de datos lineal y ordenada que almacena una colección de elementos ,que pueden ser del mismo tipo o de distintos tipos, según el lenguaje, como en Python. Mantiene el orden de inserción, permite elementos duplicados y, por lo general, es mutable su contenido puede modificarse después de crearse.
+
 
 2. ¿Cómo se accede a un elemento específico dentro de una lista?
 Se accede mediante su índice ,posición entre corchetes, por ejemplo lista[i]. En la mayoría de los lenguajes modernos ,como Python, JavaScript, C o Java, la indexación comienza en 0 para el primer elemento. En lenguajes como Python también se admiten índices negativos para contar desde el final
