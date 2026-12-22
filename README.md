@@ -43,20 +43,25 @@ respuestas
 SELECT nombre
 FROM Cliente
 WHERE idcliente = 321;
+
+
 b)
 SELECT fecha
 FROM Envio
 WHERE idenvio = 1134;
+
 c)
 
 SELECT DISTINCT c.nombre
 FROM Envio e
 JOIN Ciudad c ON e.idciudad
+
 d)
 SELECT DISTINCT c.nombre
 FROM Envio e
 JOIN Ciudad c ON e.idciudad = c.idciudad
 WHERE e.peso > 20;
+
 e)
 SELECT cl.nombre
 FROM Cliente cl
